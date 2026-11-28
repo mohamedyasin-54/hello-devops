@@ -1,0 +1,2 @@
+class object:
+            def __init__(Name, Age, gender):
